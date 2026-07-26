@@ -5,11 +5,7 @@
     "description": "通过登录页设计掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003566",
-      "ux-q-001683",
-      "ux-q-000343"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "登录页设计"
     ],
@@ -29,11 +25,7 @@
     "description": "通过注册流程掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000871",
-      "ux-q-002016",
-      "ux-q-003005"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "注册流程"
     ],
@@ -53,11 +45,7 @@
     "description": "通过首页架构掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000216",
-      "ux-q-001164",
-      "ux-q-000154"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "首页架构"
     ],
@@ -77,11 +65,7 @@
     "description": "通过个人中心掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001069",
-      "ux-q-000866",
-      "ux-q-000352"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "个人中心"
     ],
@@ -101,11 +85,7 @@
     "description": "通过搜索页面掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002943",
-      "ux-q-002766",
-      "ux-q-000582"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索页面"
     ],
@@ -125,11 +105,7 @@
     "description": "通过空状态掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003515",
-      "ux-q-000661",
-      "ux-q-002006"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "空状态"
     ],
@@ -149,11 +125,7 @@
     "description": "通过错误状态掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000746",
-      "ux-q-002755",
-      "ux-q-002342"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错误状态"
     ],
@@ -173,11 +145,7 @@
     "description": "通过表单设计掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002100",
-      "ux-q-002849",
-      "ux-q-002824"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "表单设计"
     ],
@@ -197,11 +165,7 @@
     "description": "通过卡片列表掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000556",
-      "ux-q-001304",
-      "ux-q-000193"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "卡片列表"
     ],
@@ -221,11 +185,7 @@
     "description": "通过移动端导航掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001473",
-      "ux-q-000145",
-      "ux-q-002288"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "移动端导航"
     ],
@@ -245,11 +205,7 @@
     "description": "通过后台管理掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001297",
-      "ux-q-003241",
-      "ux-q-002285"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后台管理"
     ],
@@ -269,11 +225,7 @@
     "description": "通过学习平台首页掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001710",
-      "ux-q-002110",
-      "ux-q-003448"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学习平台首页"
     ],
@@ -293,11 +245,7 @@
     "description": "通过课程详情掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000496",
-      "ux-q-000945",
-      "ux-q-001282"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程详情"
     ],
@@ -317,11 +265,7 @@
     "description": "通过购物车掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001497",
-      "ux-q-000237",
-      "ux-q-000706"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "购物车"
     ],
@@ -341,11 +285,7 @@
     "description": "通过订单流程掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002294",
-      "ux-q-001096",
-      "ux-q-000893"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单流程"
     ],
@@ -365,11 +305,7 @@
     "description": "通过Figma组件掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000709",
-      "ux-q-002195",
-      "ux-q-001366"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Figma组件"
     ],
@@ -389,11 +325,7 @@
     "description": "通过设计系统掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002378",
-      "ux-q-000603",
-      "ux-q-003088"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "设计系统"
     ],
@@ -413,11 +345,7 @@
     "description": "通过用户访谈掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002259",
-      "ux-q-002929",
-      "ux-q-001802"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户访谈"
     ],
@@ -437,11 +365,7 @@
     "description": "通过用户画像掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002170",
-      "ux-q-000772",
-      "ux-q-003398"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户画像"
     ],
@@ -461,11 +385,7 @@
     "description": "通过可用性测试掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001958",
-      "ux-q-001617",
-      "ux-q-003425"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "可用性测试"
     ],
@@ -485,11 +405,7 @@
     "description": "通过作品集掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000494",
-      "ux-q-002992",
-      "ux-q-001412"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "作品集"
     ],
@@ -509,11 +425,7 @@
     "description": "通过登录页设计掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001829",
-      "ux-q-003139",
-      "ux-q-003518"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "登录页设计"
     ],
@@ -533,11 +445,7 @@
     "description": "通过注册流程掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002984",
-      "ux-q-003576",
-      "ux-q-003679"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "注册流程"
     ],
@@ -557,11 +465,7 @@
     "description": "通过首页架构掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001278",
-      "ux-q-003620",
-      "ux-q-002786"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "首页架构"
     ],
@@ -581,11 +485,7 @@
     "description": "通过个人中心掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002814",
-      "ux-q-003487",
-      "ux-q-003100"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "个人中心"
     ],
@@ -605,11 +505,7 @@
     "description": "通过搜索页面掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000176",
-      "ux-q-002304",
-      "ux-q-002157"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索页面"
     ],
@@ -629,11 +525,7 @@
     "description": "通过空状态掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001828",
-      "ux-q-002310",
-      "ux-q-003433"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "空状态"
     ],
@@ -653,11 +545,7 @@
     "description": "通过错误状态掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003069",
-      "ux-q-002056",
-      "ux-q-002551"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错误状态"
     ],
@@ -677,11 +565,7 @@
     "description": "通过表单设计掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002268",
-      "ux-q-000960",
-      "ux-q-000472"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "表单设计"
     ],
@@ -701,11 +585,7 @@
     "description": "通过卡片列表掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000719",
-      "ux-q-001721",
-      "ux-q-002140"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "卡片列表"
     ],
@@ -725,11 +605,7 @@
     "description": "通过移动端导航掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003355",
-      "ux-q-002065",
-      "ux-q-002862"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "移动端导航"
     ],
@@ -749,11 +625,7 @@
     "description": "通过后台管理掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002097",
-      "ux-q-000996",
-      "ux-q-000789"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后台管理"
     ],
@@ -773,11 +645,7 @@
     "description": "通过学习平台首页掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002325",
-      "ux-q-001812",
-      "ux-q-001692"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学习平台首页"
     ],
@@ -797,11 +665,7 @@
     "description": "通过课程详情掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002106",
-      "ux-q-001743",
-      "ux-q-000248"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程详情"
     ],
@@ -821,11 +685,7 @@
     "description": "通过购物车掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000147",
-      "ux-q-000015",
-      "ux-q-003535"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "购物车"
     ],
@@ -845,11 +705,7 @@
     "description": "通过订单流程掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003616",
-      "ux-q-003234",
-      "ux-q-002964"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单流程"
     ],
@@ -869,11 +725,7 @@
     "description": "通过Figma组件掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000899",
-      "ux-q-002748",
-      "ux-q-001379"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Figma组件"
     ],
@@ -893,11 +745,7 @@
     "description": "通过设计系统掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001854",
-      "ux-q-001361",
-      "ux-q-003331"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "设计系统"
     ],
@@ -917,11 +765,7 @@
     "description": "通过用户访谈掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003084",
-      "ux-q-001605",
-      "ux-q-001399"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户访谈"
     ],
@@ -941,11 +785,7 @@
     "description": "通过用户画像掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000739",
-      "ux-q-001474",
-      "ux-q-003193"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户画像"
     ],
@@ -965,11 +805,7 @@
     "description": "通过可用性测试掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003371",
-      "ux-q-002624",
-      "ux-q-001329"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "可用性测试"
     ],
@@ -989,11 +825,7 @@
     "description": "通过作品集掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000980",
-      "ux-q-001657",
-      "ux-q-001738"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "作品集"
     ],
@@ -1013,11 +845,7 @@
     "description": "通过登录页设计掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001221",
-      "ux-q-002131",
-      "ux-q-002854"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "登录页设计"
     ],
@@ -1037,11 +865,7 @@
     "description": "通过注册流程掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001496",
-      "ux-q-003211",
-      "ux-q-000787"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "注册流程"
     ],
@@ -1061,11 +885,7 @@
     "description": "通过首页架构掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001964",
-      "ux-q-000360",
-      "ux-q-001071"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "首页架构"
     ],
@@ -1085,11 +905,7 @@
     "description": "通过个人中心掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001616",
-      "ux-q-000378",
-      "ux-q-003112"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "个人中心"
     ],
@@ -1109,11 +925,7 @@
     "description": "通过搜索页面掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001506",
-      "ux-q-001484",
-      "ux-q-002377"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索页面"
     ],
@@ -1133,11 +945,7 @@
     "description": "通过空状态掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003548",
-      "ux-q-003135",
-      "ux-q-003361"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "空状态"
     ],
@@ -1157,11 +965,7 @@
     "description": "通过错误状态掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003189",
-      "ux-q-002082",
-      "ux-q-000939"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错误状态"
     ],
@@ -1181,11 +985,7 @@
     "description": "通过表单设计掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001554",
-      "ux-q-000636",
-      "ux-q-000840"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "表单设计"
     ],
@@ -1205,11 +1005,7 @@
     "description": "通过卡片列表掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003265",
-      "ux-q-003467",
-      "ux-q-001297"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "卡片列表"
     ],
@@ -1229,11 +1025,7 @@
     "description": "通过移动端导航掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002673",
-      "ux-q-003279",
-      "ux-q-003339"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "移动端导航"
     ],
@@ -1253,11 +1045,7 @@
     "description": "通过后台管理掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003446",
-      "ux-q-003215",
-      "ux-q-003490"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后台管理"
     ],
@@ -1277,11 +1065,7 @@
     "description": "通过学习平台首页掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002376",
-      "ux-q-000558",
-      "ux-q-002149"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学习平台首页"
     ],
@@ -1301,11 +1085,7 @@
     "description": "通过课程详情掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002930",
-      "ux-q-000762",
-      "ux-q-003488"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程详情"
     ],
@@ -1325,11 +1105,7 @@
     "description": "通过购物车掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001187",
-      "ux-q-000032",
-      "ux-q-002202"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "购物车"
     ],
@@ -1349,11 +1125,7 @@
     "description": "通过订单流程掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003201",
-      "ux-q-001149",
-      "ux-q-000790"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单流程"
     ],
@@ -1373,11 +1145,7 @@
     "description": "通过Figma组件掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003270",
-      "ux-q-000467",
-      "ux-q-000094"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Figma组件"
     ],
@@ -1397,11 +1165,7 @@
     "description": "通过设计系统掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003453",
-      "ux-q-001851",
-      "ux-q-002876"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "设计系统"
     ],
@@ -1421,11 +1185,7 @@
     "description": "通过用户访谈掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003287",
-      "ux-q-003666",
-      "ux-q-002819"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户访谈"
     ],
@@ -1445,11 +1205,7 @@
     "description": "通过用户画像掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000693",
-      "ux-q-001544",
-      "ux-q-001165"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户画像"
     ],
@@ -1469,11 +1225,7 @@
     "description": "通过可用性测试掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001168",
-      "ux-q-001214",
-      "ux-q-001611"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "可用性测试"
     ],
@@ -1493,11 +1245,7 @@
     "description": "通过作品集掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002419",
-      "ux-q-002527",
-      "ux-q-001131"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "作品集"
     ],
@@ -1517,11 +1265,7 @@
     "description": "通过登录页设计掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000483",
-      "ux-q-002633",
-      "ux-q-003541"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "登录页设计"
     ],
@@ -1541,11 +1285,7 @@
     "description": "通过注册流程掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002831",
-      "ux-q-002758",
-      "ux-q-001764"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "注册流程"
     ],
@@ -1565,11 +1305,7 @@
     "description": "通过首页架构掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002781",
-      "ux-q-003390",
-      "ux-q-001753"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "首页架构"
     ],
@@ -1589,11 +1325,7 @@
     "description": "通过个人中心掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001045",
-      "ux-q-002134",
-      "ux-q-000611"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "个人中心"
     ],
@@ -1613,11 +1345,7 @@
     "description": "通过搜索页面掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002078",
-      "ux-q-000209",
-      "ux-q-002472"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索页面"
     ],
@@ -1637,11 +1365,7 @@
     "description": "通过空状态掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000802",
-      "ux-q-003395",
-      "ux-q-003644"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "空状态"
     ],
@@ -1661,11 +1385,7 @@
     "description": "通过错误状态掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002266",
-      "ux-q-001226",
-      "ux-q-001724"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错误状态"
     ],
@@ -1685,11 +1405,7 @@
     "description": "通过表单设计掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000095",
-      "ux-q-002613",
-      "ux-q-001759"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "表单设计"
     ],
@@ -1709,11 +1425,7 @@
     "description": "通过卡片列表掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001159",
-      "ux-q-001062",
-      "ux-q-002341"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "卡片列表"
     ],
@@ -1733,11 +1445,7 @@
     "description": "通过移动端导航掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002373",
-      "ux-q-000235",
-      "ux-q-003026"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "移动端导航"
     ],
@@ -1757,11 +1465,7 @@
     "description": "通过后台管理掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-001227",
-      "ux-q-000818",
-      "ux-q-003150"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后台管理"
     ],
@@ -1781,11 +1485,7 @@
     "description": "通过学习平台首页掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003006",
-      "ux-q-001195",
-      "ux-q-000495"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学习平台首页"
     ],
@@ -1805,11 +1505,7 @@
     "description": "通过课程详情掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-003459",
-      "ux-q-002877",
-      "ux-q-003394"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程详情"
     ],
@@ -1829,11 +1525,7 @@
     "description": "通过购物车掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002883",
-      "ux-q-003593",
-      "ux-q-000570"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "购物车"
     ],
@@ -1853,11 +1545,7 @@
     "description": "通过订单流程掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000290",
-      "ux-q-000594",
-      "ux-q-003554"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单流程"
     ],
@@ -1877,11 +1565,7 @@
     "description": "通过Figma组件掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-002505",
-      "ux-q-000652",
-      "ux-q-000091"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Figma组件"
     ],
@@ -1901,11 +1585,7 @@
     "description": "通过设计系统掌握UIUX",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ux-q-000436",
-      "ux-q-002380",
-      "ux-q-002152"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "设计系统"
     ],
@@ -1925,11 +1605,7 @@
     "description": "通过用户访谈掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002467",
-      "ux-q-001707",
-      "ux-q-003489"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户访谈"
     ],
@@ -1949,11 +1625,7 @@
     "description": "通过用户画像掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002153",
-      "ux-q-001749",
-      "ux-q-002318"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户画像"
     ],
@@ -1973,11 +1645,7 @@
     "description": "通过可用性测试掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001606",
-      "ux-q-001423",
-      "ux-q-002997"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "可用性测试"
     ],
@@ -1997,11 +1665,7 @@
     "description": "通过作品集掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002704",
-      "ux-q-001379",
-      "ux-q-000883"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "作品集"
     ],
@@ -2021,11 +1685,7 @@
     "description": "通过登录页设计掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003697",
-      "ux-q-002846",
-      "ux-q-002455"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "登录页设计"
     ],
@@ -2045,11 +1705,7 @@
     "description": "通过注册流程掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002397",
-      "ux-q-001303",
-      "ux-q-000927"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "注册流程"
     ],
@@ -2069,11 +1725,7 @@
     "description": "通过首页架构掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003613",
-      "ux-q-000377",
-      "ux-q-002676"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "首页架构"
     ],
@@ -2093,11 +1745,7 @@
     "description": "通过个人中心掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002200",
-      "ux-q-000057",
-      "ux-q-000977"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "个人中心"
     ],
@@ -2117,11 +1765,7 @@
     "description": "通过搜索页面掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003456",
-      "ux-q-000256",
-      "ux-q-002297"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索页面"
     ],
@@ -2141,11 +1785,7 @@
     "description": "通过空状态掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001357",
-      "ux-q-002379",
-      "ux-q-000846"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "空状态"
     ],
@@ -2165,11 +1805,7 @@
     "description": "通过错误状态掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000943",
-      "ux-q-003082",
-      "ux-q-002520"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错误状态"
     ],
@@ -2189,11 +1825,7 @@
     "description": "通过表单设计掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001309",
-      "ux-q-001381",
-      "ux-q-000667"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "表单设计"
     ],
@@ -2213,11 +1845,7 @@
     "description": "通过卡片列表掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001118",
-      "ux-q-001033",
-      "ux-q-000175"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "卡片列表"
     ],
@@ -2237,11 +1865,7 @@
     "description": "通过移动端导航掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000786",
-      "ux-q-001611",
-      "ux-q-002477"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "移动端导航"
     ],
@@ -2261,11 +1885,7 @@
     "description": "通过后台管理掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000536",
-      "ux-q-003480",
-      "ux-q-002125"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后台管理"
     ],
@@ -2285,11 +1905,7 @@
     "description": "通过学习平台首页掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002866",
-      "ux-q-003365",
-      "ux-q-002102"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学习平台首页"
     ],
@@ -2309,11 +1925,7 @@
     "description": "通过课程详情掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001340",
-      "ux-q-001988",
-      "ux-q-000604"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程详情"
     ],
@@ -2333,11 +1945,7 @@
     "description": "通过购物车掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003134",
-      "ux-q-001223",
-      "ux-q-000555"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "购物车"
     ],
@@ -2357,11 +1965,7 @@
     "description": "通过订单流程掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001947",
-      "ux-q-000838",
-      "ux-q-000551"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单流程"
     ],
@@ -2381,11 +1985,7 @@
     "description": "通过Figma组件掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003447",
-      "ux-q-000482",
-      "ux-q-000921"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Figma组件"
     ],
@@ -2405,11 +2005,7 @@
     "description": "通过设计系统掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000066",
-      "ux-q-001798",
-      "ux-q-003581"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "设计系统"
     ],
@@ -2429,11 +2025,7 @@
     "description": "通过用户访谈掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000086",
-      "ux-q-001325",
-      "ux-q-001007"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户访谈"
     ],
@@ -2453,11 +2045,7 @@
     "description": "通过用户画像掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003079",
-      "ux-q-001096",
-      "ux-q-002068"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户画像"
     ],
@@ -2477,11 +2065,7 @@
     "description": "通过可用性测试掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002778",
-      "ux-q-002468",
-      "ux-q-001637"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "可用性测试"
     ],
@@ -2501,11 +2085,7 @@
     "description": "通过作品集掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001225",
-      "ux-q-000993",
-      "ux-q-002770"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "作品集"
     ],
@@ -2525,11 +2105,7 @@
     "description": "通过登录页设计掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001015",
-      "ux-q-002692",
-      "ux-q-001363"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "登录页设计"
     ],
@@ -2549,11 +2125,7 @@
     "description": "通过注册流程掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001209",
-      "ux-q-000541",
-      "ux-q-000859"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "注册流程"
     ],
@@ -2573,11 +2145,7 @@
     "description": "通过首页架构掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000113",
-      "ux-q-003682",
-      "ux-q-002318"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "首页架构"
     ],
@@ -2597,11 +2165,7 @@
     "description": "通过个人中心掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002132",
-      "ux-q-000873",
-      "ux-q-003517"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "个人中心"
     ],
@@ -2621,11 +2185,7 @@
     "description": "通过搜索页面掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000476",
-      "ux-q-001590",
-      "ux-q-001910"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索页面"
     ],
@@ -2645,11 +2205,7 @@
     "description": "通过空状态掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001592",
-      "ux-q-000287",
-      "ux-q-000840"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "空状态"
     ],
@@ -2669,11 +2225,7 @@
     "description": "通过错误状态掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001327",
-      "ux-q-002583",
-      "ux-q-000794"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错误状态"
     ],
@@ -2693,11 +2245,7 @@
     "description": "通过表单设计掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003052",
-      "ux-q-000266",
-      "ux-q-001852"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "表单设计"
     ],
@@ -2717,11 +2265,7 @@
     "description": "通过卡片列表掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001828",
-      "ux-q-001378",
-      "ux-q-000706"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "卡片列表"
     ],
@@ -2741,11 +2285,7 @@
     "description": "通过移动端导航掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002205",
-      "ux-q-000562",
-      "ux-q-002588"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "移动端导航"
     ],
@@ -2765,11 +2305,7 @@
     "description": "通过后台管理掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003079",
-      "ux-q-001566",
-      "ux-q-000730"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后台管理"
     ],
@@ -2789,11 +2325,7 @@
     "description": "通过学习平台首页掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000211",
-      "ux-q-000855",
-      "ux-q-001727"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学习平台首页"
     ],
@@ -2813,11 +2345,7 @@
     "description": "通过课程详情掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002747",
-      "ux-q-000606",
-      "ux-q-002132"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程详情"
     ],
@@ -2837,11 +2365,7 @@
     "description": "通过购物车掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003411",
-      "ux-q-003497",
-      "ux-q-001763"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "购物车"
     ],
@@ -2861,11 +2385,7 @@
     "description": "通过订单流程掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003269",
-      "ux-q-000596",
-      "ux-q-003501"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单流程"
     ],
@@ -2885,11 +2405,7 @@
     "description": "通过Figma组件掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002213",
-      "ux-q-001870",
-      "ux-q-002505"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Figma组件"
     ],
@@ -2909,11 +2425,7 @@
     "description": "通过设计系统掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000121",
-      "ux-q-000426",
-      "ux-q-002331"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "设计系统"
     ],
@@ -2933,11 +2445,7 @@
     "description": "通过用户访谈掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003464",
-      "ux-q-000406",
-      "ux-q-001909"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户访谈"
     ],
@@ -2957,11 +2465,7 @@
     "description": "通过用户画像掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003119",
-      "ux-q-001963",
-      "ux-q-001844"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户画像"
     ],
@@ -2981,11 +2485,7 @@
     "description": "通过可用性测试掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003440",
-      "ux-q-003571",
-      "ux-q-003360"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "可用性测试"
     ],
@@ -3005,11 +2505,7 @@
     "description": "通过作品集掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003131",
-      "ux-q-001291",
-      "ux-q-003384"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "作品集"
     ],
@@ -3029,11 +2525,7 @@
     "description": "通过登录页设计掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001091",
-      "ux-q-002596",
-      "ux-q-000654"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "登录页设计"
     ],
@@ -3053,11 +2545,7 @@
     "description": "通过注册流程掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000622",
-      "ux-q-000086",
-      "ux-q-002629"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "注册流程"
     ],
@@ -3077,11 +2565,7 @@
     "description": "通过首页架构掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000527",
-      "ux-q-000026",
-      "ux-q-000475"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "首页架构"
     ],
@@ -3101,11 +2585,7 @@
     "description": "通过个人中心掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003126",
-      "ux-q-001282",
-      "ux-q-000008"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "个人中心"
     ],
@@ -3125,11 +2605,7 @@
     "description": "通过搜索页面掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001642",
-      "ux-q-001901",
-      "ux-q-001400"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索页面"
     ],
@@ -3149,11 +2625,7 @@
     "description": "通过空状态掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002421",
-      "ux-q-002308",
-      "ux-q-002072"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "空状态"
     ],
@@ -3173,11 +2645,7 @@
     "description": "通过错误状态掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000338",
-      "ux-q-000312",
-      "ux-q-003674"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错误状态"
     ],
@@ -3197,11 +2665,7 @@
     "description": "通过表单设计掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003404",
-      "ux-q-000546",
-      "ux-q-003251"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "表单设计"
     ],
@@ -3221,11 +2685,7 @@
     "description": "通过卡片列表掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003392",
-      "ux-q-002548",
-      "ux-q-000731"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "卡片列表"
     ],
@@ -3245,11 +2705,7 @@
     "description": "通过移动端导航掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002247",
-      "ux-q-001249",
-      "ux-q-001290"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "移动端导航"
     ],
@@ -3269,11 +2725,7 @@
     "description": "通过后台管理掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002757",
-      "ux-q-002061",
-      "ux-q-002294"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后台管理"
     ],
@@ -3293,11 +2745,7 @@
     "description": "通过学习平台首页掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000538",
-      "ux-q-003222",
-      "ux-q-003204"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学习平台首页"
     ],
@@ -3317,11 +2765,7 @@
     "description": "通过课程详情掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000740",
-      "ux-q-001608",
-      "ux-q-001159"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程详情"
     ],
@@ -3341,11 +2785,7 @@
     "description": "通过购物车掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002881",
-      "ux-q-002556",
-      "ux-q-000983"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "购物车"
     ],
@@ -3365,11 +2805,7 @@
     "description": "通过订单流程掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003236",
-      "ux-q-000710",
-      "ux-q-002522"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单流程"
     ],
@@ -3389,11 +2825,7 @@
     "description": "通过Figma组件掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001370",
-      "ux-q-002775",
-      "ux-q-001301"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Figma组件"
     ],
@@ -3413,11 +2845,7 @@
     "description": "通过设计系统掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001140",
-      "ux-q-003242",
-      "ux-q-001597"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "设计系统"
     ],
@@ -3437,11 +2865,7 @@
     "description": "通过用户访谈掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002863",
-      "ux-q-002353",
-      "ux-q-000939"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户访谈"
     ],
@@ -3461,11 +2885,7 @@
     "description": "通过用户画像掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003644",
-      "ux-q-000698",
-      "ux-q-003324"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户画像"
     ],
@@ -3485,11 +2905,7 @@
     "description": "通过可用性测试掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003321",
-      "ux-q-001537",
-      "ux-q-000351"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "可用性测试"
     ],
@@ -3509,11 +2925,7 @@
     "description": "通过作品集掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003443",
-      "ux-q-001364",
-      "ux-q-001689"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "作品集"
     ],
@@ -3533,11 +2945,7 @@
     "description": "通过登录页设计掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002957",
-      "ux-q-000701",
-      "ux-q-000618"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "登录页设计"
     ],
@@ -3557,11 +2965,7 @@
     "description": "通过注册流程掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000097",
-      "ux-q-002975",
-      "ux-q-002337"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "注册流程"
     ],
@@ -3581,11 +2985,7 @@
     "description": "通过首页架构掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003070",
-      "ux-q-000107",
-      "ux-q-001993"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "首页架构"
     ],
@@ -3605,11 +3005,7 @@
     "description": "通过个人中心掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002046",
-      "ux-q-001310",
-      "ux-q-001245"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "个人中心"
     ],
@@ -3629,11 +3025,7 @@
     "description": "通过搜索页面掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001030",
-      "ux-q-002555",
-      "ux-q-000041"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索页面"
     ],
@@ -3653,11 +3045,7 @@
     "description": "通过空状态掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000296",
-      "ux-q-001645",
-      "ux-q-001890"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "空状态"
     ],
@@ -3677,11 +3065,7 @@
     "description": "通过错误状态掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000798",
-      "ux-q-002221",
-      "ux-q-002723"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错误状态"
     ],
@@ -3701,11 +3085,7 @@
     "description": "通过表单设计掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000258",
-      "ux-q-000874",
-      "ux-q-002758"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "表单设计"
     ],
@@ -3725,11 +3105,7 @@
     "description": "通过卡片列表掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000867",
-      "ux-q-001997",
-      "ux-q-003605"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "卡片列表"
     ],
@@ -3749,11 +3125,7 @@
     "description": "通过移动端导航掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-000337",
-      "ux-q-000185",
-      "ux-q-002889"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "移动端导航"
     ],
@@ -3773,11 +3145,7 @@
     "description": "通过后台管理掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-002711",
-      "ux-q-002924",
-      "ux-q-003334"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后台管理"
     ],
@@ -3797,11 +3165,7 @@
     "description": "通过学习平台首页掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-001034",
-      "ux-q-002920",
-      "ux-q-002619"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学习平台首页"
     ],
@@ -3821,11 +3185,7 @@
     "description": "通过课程详情掌握UIUX",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ux-q-003306",
-      "ux-q-001775",
-      "ux-q-001016"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程详情"
     ],
@@ -3845,11 +3205,7 @@
     "description": "通过购物车掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001196",
-      "ux-q-001658",
-      "ux-q-000504"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "购物车"
     ],
@@ -3869,11 +3225,7 @@
     "description": "通过订单流程掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002963",
-      "ux-q-002989",
-      "ux-q-002179"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单流程"
     ],
@@ -3893,11 +3245,7 @@
     "description": "通过Figma组件掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001587",
-      "ux-q-002845",
-      "ux-q-003619"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Figma组件"
     ],
@@ -3917,11 +3265,7 @@
     "description": "通过设计系统掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002631",
-      "ux-q-002550",
-      "ux-q-000436"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "设计系统"
     ],
@@ -3941,11 +3285,7 @@
     "description": "通过用户访谈掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000384",
-      "ux-q-002605",
-      "ux-q-002290"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户访谈"
     ],
@@ -3965,11 +3305,7 @@
     "description": "通过用户画像掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001218",
-      "ux-q-001493",
-      "ux-q-000517"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户画像"
     ],
@@ -3989,11 +3325,7 @@
     "description": "通过可用性测试掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001007",
-      "ux-q-002673",
-      "ux-q-000211"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "可用性测试"
     ],
@@ -4013,11 +3345,7 @@
     "description": "通过作品集掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003135",
-      "ux-q-002106",
-      "ux-q-002669"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "作品集"
     ],
@@ -4037,11 +3365,7 @@
     "description": "通过登录页设计掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001622",
-      "ux-q-002499",
-      "ux-q-002980"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "登录页设计"
     ],
@@ -4061,11 +3385,7 @@
     "description": "通过注册流程掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002277",
-      "ux-q-001323",
-      "ux-q-002352"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "注册流程"
     ],
@@ -4085,11 +3405,7 @@
     "description": "通过首页架构掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000105",
-      "ux-q-003171",
-      "ux-q-000297"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "首页架构"
     ],
@@ -4109,11 +3425,7 @@
     "description": "通过个人中心掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000349",
-      "ux-q-002666",
-      "ux-q-002312"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "个人中心"
     ],
@@ -4133,11 +3445,7 @@
     "description": "通过搜索页面掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000962",
-      "ux-q-002369",
-      "ux-q-002451"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索页面"
     ],
@@ -4157,11 +3465,7 @@
     "description": "通过空状态掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001839",
-      "ux-q-003443",
-      "ux-q-002067"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "空状态"
     ],
@@ -4181,11 +3485,7 @@
     "description": "通过错误状态掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000682",
-      "ux-q-001883",
-      "ux-q-002195"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错误状态"
     ],
@@ -4205,11 +3505,7 @@
     "description": "通过表单设计掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000618",
-      "ux-q-001994",
-      "ux-q-000044"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "表单设计"
     ],
@@ -4229,11 +3525,7 @@
     "description": "通过卡片列表掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001097",
-      "ux-q-000159",
-      "ux-q-001121"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "卡片列表"
     ],
@@ -4253,11 +3545,7 @@
     "description": "通过移动端导航掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003649",
-      "ux-q-001007",
-      "ux-q-003019"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "移动端导航"
     ],
@@ -4277,11 +3565,7 @@
     "description": "通过后台管理掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002074",
-      "ux-q-000681",
-      "ux-q-001497"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后台管理"
     ],
@@ -4301,11 +3585,7 @@
     "description": "通过学习平台首页掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002546",
-      "ux-q-003049",
-      "ux-q-003284"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学习平台首页"
     ],
@@ -4325,11 +3605,7 @@
     "description": "通过课程详情掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003183",
-      "ux-q-003644",
-      "ux-q-002758"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程详情"
     ],
@@ -4349,11 +3625,7 @@
     "description": "通过购物车掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000576",
-      "ux-q-002419",
-      "ux-q-002726"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "购物车"
     ],
@@ -4373,11 +3645,7 @@
     "description": "通过订单流程掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002547",
-      "ux-q-000233",
-      "ux-q-003391"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单流程"
     ],
@@ -4397,11 +3665,7 @@
     "description": "通过Figma组件掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000397",
-      "ux-q-001950",
-      "ux-q-000460"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Figma组件"
     ],
@@ -4421,11 +3685,7 @@
     "description": "通过设计系统掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001156",
-      "ux-q-002293",
-      "ux-q-000954"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "设计系统"
     ],
@@ -4445,11 +3705,7 @@
     "description": "通过用户访谈掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000027",
-      "ux-q-000914",
-      "ux-q-002282"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户访谈"
     ],
@@ -4469,11 +3725,7 @@
     "description": "通过用户画像掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000996",
-      "ux-q-000349",
-      "ux-q-001519"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户画像"
     ],
@@ -4493,11 +3745,7 @@
     "description": "通过可用性测试掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000025",
-      "ux-q-003300",
-      "ux-q-000652"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "可用性测试"
     ],
@@ -4517,11 +3765,7 @@
     "description": "通过作品集掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003151",
-      "ux-q-003471",
-      "ux-q-002988"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "作品集"
     ],
@@ -4541,11 +3785,7 @@
     "description": "通过登录页设计掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001001",
-      "ux-q-001037",
-      "ux-q-001343"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "登录页设计"
     ],
@@ -4565,11 +3805,7 @@
     "description": "通过注册流程掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003290",
-      "ux-q-001571",
-      "ux-q-000778"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "注册流程"
     ],
@@ -4589,11 +3825,7 @@
     "description": "通过首页架构掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002796",
-      "ux-q-000915",
-      "ux-q-003352"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "首页架构"
     ],
@@ -4613,11 +3845,7 @@
     "description": "通过个人中心掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000219",
-      "ux-q-003037",
-      "ux-q-002837"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "个人中心"
     ],
@@ -4637,11 +3865,7 @@
     "description": "通过搜索页面掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000024",
-      "ux-q-000642",
-      "ux-q-001617"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索页面"
     ],
@@ -4661,11 +3885,7 @@
     "description": "通过空状态掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002727",
-      "ux-q-002158",
-      "ux-q-000202"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "空状态"
     ],
@@ -4685,11 +3905,7 @@
     "description": "通过错误状态掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003022",
-      "ux-q-001693",
-      "ux-q-000451"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错误状态"
     ],
@@ -4709,11 +3925,7 @@
     "description": "通过表单设计掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003213",
-      "ux-q-000869",
-      "ux-q-002469"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "表单设计"
     ],
@@ -4733,11 +3945,7 @@
     "description": "通过卡片列表掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002143",
-      "ux-q-001568",
-      "ux-q-000570"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "卡片列表"
     ],
@@ -4757,11 +3965,7 @@
     "description": "通过移动端导航掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003065",
-      "ux-q-001419",
-      "ux-q-000353"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "移动端导航"
     ],
@@ -4781,11 +3985,7 @@
     "description": "通过后台管理掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001087",
-      "ux-q-002451",
-      "ux-q-000653"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后台管理"
     ],
@@ -4805,11 +4005,7 @@
     "description": "通过学习平台首页掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002547",
-      "ux-q-003182",
-      "ux-q-001354"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学习平台首页"
     ],
@@ -4829,11 +4025,7 @@
     "description": "通过课程详情掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001641",
-      "ux-q-000793",
-      "ux-q-001210"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程详情"
     ],
@@ -4853,11 +4045,7 @@
     "description": "通过购物车掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001865",
-      "ux-q-002364",
-      "ux-q-002109"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "购物车"
     ],
@@ -4877,11 +4065,7 @@
     "description": "通过订单流程掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003294",
-      "ux-q-000110",
-      "ux-q-001254"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单流程"
     ],
@@ -4901,11 +4085,7 @@
     "description": "通过Figma组件掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002736",
-      "ux-q-002096",
-      "ux-q-001728"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Figma组件"
     ],
@@ -4925,11 +4105,7 @@
     "description": "通过设计系统掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000276",
-      "ux-q-002857",
-      "ux-q-002674"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "设计系统"
     ],
@@ -4949,11 +4125,7 @@
     "description": "通过用户访谈掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000092",
-      "ux-q-001920",
-      "ux-q-002714"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户访谈"
     ],
@@ -4973,11 +4145,7 @@
     "description": "通过用户画像掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002219",
-      "ux-q-001892",
-      "ux-q-001923"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户画像"
     ],
@@ -4997,11 +4165,7 @@
     "description": "通过可用性测试掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001853",
-      "ux-q-000163",
-      "ux-q-000592"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "可用性测试"
     ],
@@ -5021,11 +4185,7 @@
     "description": "通过作品集掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002141",
-      "ux-q-003363",
-      "ux-q-001521"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "作品集"
     ],
@@ -5045,11 +4205,7 @@
     "description": "通过登录页设计掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000834",
-      "ux-q-000264",
-      "ux-q-002144"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "登录页设计"
     ],
@@ -5069,11 +4225,7 @@
     "description": "通过注册流程掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002003",
-      "ux-q-003133",
-      "ux-q-003606"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "注册流程"
     ],
@@ -5093,11 +4245,7 @@
     "description": "通过首页架构掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000029",
-      "ux-q-001966",
-      "ux-q-002057"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "首页架构"
     ],
@@ -5117,11 +4265,7 @@
     "description": "通过个人中心掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002195",
-      "ux-q-000193",
-      "ux-q-000362"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "个人中心"
     ],
@@ -5141,11 +4285,7 @@
     "description": "通过搜索页面掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000986",
-      "ux-q-000150",
-      "ux-q-001894"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索页面"
     ],
@@ -5165,11 +4305,7 @@
     "description": "通过空状态掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002678",
-      "ux-q-003186",
-      "ux-q-003459"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "空状态"
     ],
@@ -5189,11 +4325,7 @@
     "description": "通过错误状态掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003496",
-      "ux-q-000299",
-      "ux-q-000426"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错误状态"
     ],
@@ -5213,11 +4345,7 @@
     "description": "通过表单设计掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000465",
-      "ux-q-001250",
-      "ux-q-001784"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "表单设计"
     ],
@@ -5237,11 +4365,7 @@
     "description": "通过卡片列表掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002948",
-      "ux-q-003381",
-      "ux-q-003092"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "卡片列表"
     ],
@@ -5261,11 +4385,7 @@
     "description": "通过移动端导航掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003553",
-      "ux-q-002578",
-      "ux-q-001552"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "移动端导航"
     ],
@@ -5285,11 +4405,7 @@
     "description": "通过后台管理掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002405",
-      "ux-q-002773",
-      "ux-q-001800"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后台管理"
     ],
@@ -5309,11 +4425,7 @@
     "description": "通过学习平台首页掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003109",
-      "ux-q-003655",
-      "ux-q-001659"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学习平台首页"
     ],
@@ -5333,11 +4445,7 @@
     "description": "通过课程详情掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000416",
-      "ux-q-000456",
-      "ux-q-000290"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程详情"
     ],
@@ -5357,11 +4465,7 @@
     "description": "通过购物车掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003315",
-      "ux-q-001031",
-      "ux-q-000342"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "购物车"
     ],
@@ -5381,11 +4485,7 @@
     "description": "通过订单流程掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003217",
-      "ux-q-003252",
-      "ux-q-001406"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单流程"
     ],
@@ -5405,11 +4505,7 @@
     "description": "通过Figma组件掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002358",
-      "ux-q-002052",
-      "ux-q-001382"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Figma组件"
     ],
@@ -5429,11 +4525,7 @@
     "description": "通过设计系统掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000905",
-      "ux-q-000399",
-      "ux-q-003123"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "设计系统"
     ],
@@ -5453,11 +4545,7 @@
     "description": "通过用户访谈掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003131",
-      "ux-q-001902",
-      "ux-q-003588"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户访谈"
     ],
@@ -5477,11 +4565,7 @@
     "description": "通过用户画像掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000101",
-      "ux-q-001924",
-      "ux-q-000155"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户画像"
     ],
@@ -5501,11 +4585,7 @@
     "description": "通过可用性测试掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000293",
-      "ux-q-002955",
-      "ux-q-002574"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "可用性测试"
     ],
@@ -5525,11 +4605,7 @@
     "description": "通过作品集掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003313",
-      "ux-q-001372",
-      "ux-q-002242"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "作品集"
     ],
@@ -5549,11 +4625,7 @@
     "description": "通过登录页设计掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002226",
-      "ux-q-003278",
-      "ux-q-000258"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "登录页设计"
     ],
@@ -5573,11 +4645,7 @@
     "description": "通过注册流程掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000350",
-      "ux-q-000836",
-      "ux-q-000027"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "注册流程"
     ],
@@ -5597,11 +4665,7 @@
     "description": "通过首页架构掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002610",
-      "ux-q-001281",
-      "ux-q-000808"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "首页架构"
     ],
@@ -5621,11 +4685,7 @@
     "description": "通过个人中心掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000959",
-      "ux-q-002244",
-      "ux-q-002041"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "个人中心"
     ],
@@ -5645,11 +4705,7 @@
     "description": "通过搜索页面掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001654",
-      "ux-q-003186",
-      "ux-q-002722"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索页面"
     ],
@@ -5669,11 +4725,7 @@
     "description": "通过空状态掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002353",
-      "ux-q-002248",
-      "ux-q-001642"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "空状态"
     ],
@@ -5693,11 +4745,7 @@
     "description": "通过错误状态掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002031",
-      "ux-q-002519",
-      "ux-q-002523"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错误状态"
     ],
@@ -5717,11 +4765,7 @@
     "description": "通过表单设计掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003101",
-      "ux-q-003000",
-      "ux-q-000748"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "表单设计"
     ],
@@ -5741,11 +4785,7 @@
     "description": "通过卡片列表掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002268",
-      "ux-q-003246",
-      "ux-q-000105"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "卡片列表"
     ],
@@ -5765,11 +4805,7 @@
     "description": "通过移动端导航掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001318",
-      "ux-q-002386",
-      "ux-q-001247"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "移动端导航"
     ],
@@ -5789,11 +4825,7 @@
     "description": "通过后台管理掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003059",
-      "ux-q-002212",
-      "ux-q-001348"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "后台管理"
     ],
@@ -5813,11 +4845,7 @@
     "description": "通过学习平台首页掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002536",
-      "ux-q-001817",
-      "ux-q-000774"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学习平台首页"
     ],
@@ -5837,11 +4865,7 @@
     "description": "通过课程详情掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003444",
-      "ux-q-002873",
-      "ux-q-001546"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程详情"
     ],
@@ -5861,11 +4885,7 @@
     "description": "通过购物车掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002343",
-      "ux-q-001993",
-      "ux-q-002883"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "购物车"
     ],
@@ -5885,11 +4905,7 @@
     "description": "通过订单流程掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002545",
-      "ux-q-003643",
-      "ux-q-001921"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单流程"
     ],
@@ -5909,11 +4925,7 @@
     "description": "通过Figma组件掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002536",
-      "ux-q-001309",
-      "ux-q-000887"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Figma组件"
     ],
@@ -5933,11 +4945,7 @@
     "description": "通过设计系统掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002128",
-      "ux-q-002279",
-      "ux-q-002184"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "设计系统"
     ],
@@ -5957,11 +4965,7 @@
     "description": "通过用户访谈掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003269",
-      "ux-q-001158",
-      "ux-q-002672"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户访谈"
     ],
@@ -5981,11 +4985,7 @@
     "description": "通过用户画像掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001962",
-      "ux-q-001530",
-      "ux-q-003397"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户画像"
     ],
@@ -6005,11 +5005,7 @@
     "description": "通过可用性测试掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003074",
-      "ux-q-002410",
-      "ux-q-001015"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "可用性测试"
     ],
@@ -6029,11 +5025,7 @@
     "description": "通过作品集掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003074",
-      "ux-q-000435",
-      "ux-q-001639"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "作品集"
     ],
@@ -6053,11 +5045,7 @@
     "description": "通过登录页设计掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001486",
-      "ux-q-000475",
-      "ux-q-000450"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "登录页设计"
     ],
@@ -6077,11 +5065,7 @@
     "description": "通过注册流程掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001152",
-      "ux-q-003147",
-      "ux-q-001756"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "注册流程"
     ],
@@ -6101,11 +5085,7 @@
     "description": "通过首页架构掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001110",
-      "ux-q-003092",
-      "ux-q-001910"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "首页架构"
     ],
@@ -6125,11 +5105,7 @@
     "description": "通过个人中心掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-003019",
-      "ux-q-000804",
-      "ux-q-000214"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "个人中心"
     ],
@@ -6149,11 +5125,7 @@
     "description": "通过搜索页面掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001864",
-      "ux-q-002337",
-      "ux-q-002193"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索页面"
     ],
@@ -6173,11 +5145,7 @@
     "description": "通过空状态掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-000999",
-      "ux-q-002963",
-      "ux-q-000480"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "空状态"
     ],
@@ -6197,11 +5165,7 @@
     "description": "通过错误状态掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-001332",
-      "ux-q-003365",
-      "ux-q-003245"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错误状态"
     ],
@@ -6221,11 +5185,7 @@
     "description": "通过表单设计掌握UIUX",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ux-q-002286",
-      "ux-q-000403",
-      "ux-q-000709"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "表单设计"
     ],

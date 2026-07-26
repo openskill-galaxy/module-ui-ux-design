@@ -1,31 +1,60 @@
 [
   {
     "id": "mod-ui-ux-design-exam-1",
-    "slug": "final-exam",
-    "title": "UI/UX设计与产品原型 核心期末综合自测",
-    "summary": "全面检验您对 UI/UX设计与产品原型 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "UI/UX设计与产品原型 基础入门测验",
+    "summary": "覆盖 UI/UX 概念辨析、原型价值、视觉层级与格式塔原则等入门必备考点。",
     "difficulty": "easy",
     "questionIds": [
       "mod-ui-ux-design-q-1",
       "mod-ui-ux-design-q-2",
       "mod-ui-ux-design-q-3",
-      "mod-ui-ux-design-q-4",
-      "mod-ui-ux-design-q-5",
-      "mod-ui-ux-design-q-6"
+      "mod-ui-ux-design-q-12",
+      "mod-ui-ux-design-q-15",
+      "mod-ui-ux-design-q-19",
+      "mod-ui-ux-design-q-21",
+      "mod-ui-ux-design-q-22",
+      "mod-ui-ux-design-q-24"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-ui-ux-design-exam-2",
-    "slug": "basic-exam",
-    "title": "UI/UX设计与产品原型 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "UI/UX设计与产品原型 进阶强化测验",
+    "summary": "聚焦交互定律、无障碍标准、信息架构方法与设计系统等核心进阶主题。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-ui-ux-design-q-1",
-      "mod-ui-ux-design-q-2",
-      "mod-ui-ux-design-q-3"
+      "mod-ui-ux-design-q-4",
+      "mod-ui-ux-design-q-5",
+      "mod-ui-ux-design-q-6",
+      "mod-ui-ux-design-q-7",
+      "mod-ui-ux-design-q-8",
+      "mod-ui-ux-design-q-9",
+      "mod-ui-ux-design-q-10",
+      "mod-ui-ux-design-q-11",
+      "mod-ui-ux-design-q-14",
+      "mod-ui-ux-design-q-20"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-ui-ux-design-exam-3",
+    "slug": "comprehensive-exam",
+    "title": "UI/UX设计与产品原型 综合模拟考试",
+    "summary": "综合考查 A/B 测试、表单体验、暗黑模式、栅格系统与可用性量表，模拟真实项目实战难度。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-ui-ux-design-q-8",
+      "mod-ui-ux-design-q-9",
+      "mod-ui-ux-design-q-13",
+      "mod-ui-ux-design-q-16",
+      "mod-ui-ux-design-q-17",
+      "mod-ui-ux-design-q-18",
+      "mod-ui-ux-design-q-20",
+      "mod-ui-ux-design-q-23"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60
