@@ -5,17 +5,38 @@
     "type": "single",
     "stem": "UI 设计与 UX 设计的关系，下列描述最准确的是？",
     "options": [
-      { "key": "A", "text": "UI 关注界面的视觉呈现与交互控件，UX 关注用户使用产品全过程的整体体验，UI 是 UX 的组成部分之一" },
-      { "key": "B", "text": "UI 与 UX 是同一个岗位的两种叫法，工作内容完全相同" },
-      { "key": "C", "text": "UX 只负责画高保真视觉稿，UI 负责用户调研" },
-      { "key": "D", "text": "UI 决定产品功能范围，UX 决定代码架构" }
+      {
+        "key": "A",
+        "text": "UI 关注界面的视觉呈现与交互控件，UX 关注用户使用产品全过程的整体体验，UI 是 UX 的组成部分之一"
+      },
+      {
+        "key": "B",
+        "text": "UI 与 UX 是同一个岗位的两种叫法，工作内容完全相同"
+      },
+      {
+        "key": "C",
+        "text": "UX 只负责画高保真视觉稿，UI 负责用户调研"
+      },
+      {
+        "key": "D",
+        "text": "UI 决定产品功能范围，UX 决定代码架构"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "UX（用户体验）覆盖用户研究、信息架构、交互流程、可用性等产品使用全链路；UI（用户界面）聚焦视觉层的布局、色彩、字体与控件设计，是体验落地的载体之一。C 恰好把两者职责说反了；B、D 均不成立。",
-    "tags": ["UI", "UX", "基础概念"],
+    "tags": [
+      "UI",
+      "UX",
+      "基础概念"
+    ],
     "difficulty": "easy",
     "chapter": "mod-ui-ux-design-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ux-kp-0001",
+      "ux-kp-0002"
+    ],
     "estimated_time": 2
   },
   {
@@ -24,16 +45,33 @@
     "type": "single",
     "stem": "尼尔森十大可用性原则中，\"系统应在合理时间内通过适当反馈让用户知道正在发生什么\"对应的是哪一条？",
     "options": [
-      { "key": "A", "text": "系统状态可见性（Visibility of System Status）" },
-      { "key": "B", "text": "美学与极简设计（Aesthetic and Minimalist Design）" },
-      { "key": "C", "text": "帮助与文档（Help and Documentation）" },
-      { "key": "D", "text": "灵活性与使用效率（Flexibility and Efficiency of Use）" }
+      {
+        "key": "A",
+        "text": "系统状态可见性（Visibility of System Status）"
+      },
+      {
+        "key": "B",
+        "text": "美学与极简设计（Aesthetic and Minimalist Design）"
+      },
+      {
+        "key": "C",
+        "text": "帮助与文档（Help and Documentation）"
+      },
+      {
+        "key": "D",
+        "text": "灵活性与使用效率（Flexibility and Efficiency of Use）"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "系统状态可见性要求及时反馈：加载进度条、按钮点击态、上传成功提示都是其体现，缺失反馈会让用户困惑甚至重复操作。极简设计强调去除无关信息；帮助文档强调必要时提供易查的帮助；灵活性强调为熟练用户提供快捷方式。",
-    "tags": ["可用性原则", "尼尔森启发式"],
+    "tags": [
+      "可用性原则",
+      "尼尔森启发式"
+    ],
     "difficulty": "easy",
-    "chapter": "mod-ui-ux-design-c-2",
+    "chapter": "mod-ui-ux-design-c-1",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -43,17 +81,36 @@
     "type": "single",
     "stem": "产品设计流程中，\"低保真原型（Low-fidelity Prototype）\"的主要价值是？",
     "options": [
-      { "key": "A", "text": "以低成本快速验证信息架构与流程方案，便于早期收集反馈和迭代" },
-      { "key": "B", "text": "直接作为开发交付的最终视觉标注稿" },
-      { "key": "C", "text": "替代用户调研，省去与用户接触的环节" },
-      { "key": "D", "text": "展示品牌色彩与字体规范的最终效果" }
+      {
+        "key": "A",
+        "text": "以低成本快速验证信息架构与流程方案，便于早期收集反馈和迭代"
+      },
+      {
+        "key": "B",
+        "text": "直接作为开发交付的最终视觉标注稿"
+      },
+      {
+        "key": "C",
+        "text": "替代用户调研，省去与用户接触的环节"
+      },
+      {
+        "key": "D",
+        "text": "展示品牌色彩与字体规范的最终效果"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "低保真原型（线框图、纸面原型）刻意舍弃视觉细节，聚焦结构、流程与内容优先级，改动成本极低，适合在方案未定时快速试错。视觉标注与品牌呈现是高保真稿的职责；原型是承载调研与测试的工具，不能替代用户研究本身。",
-    "tags": ["原型设计", "线框图"],
+    "tags": [
+      "原型设计",
+      "线框图"
+    ],
     "difficulty": "easy",
-    "chapter": "mod-ui-ux-design-c-3",
-    "knowledge_points": [],
+    "chapter": "mod-ui-ux-design-c-2",
+    "knowledge_points": [
+      "ux-kp-0008"
+    ],
     "estimated_time": 2
   },
   {
@@ -62,17 +119,36 @@
     "type": "single",
     "stem": "费茨定律（Fitts's Law）对界面设计的直接指导意义是？",
     "options": [
-      { "key": "A", "text": "目标越大、距离越近越容易点中，因此高频操作按钮应足够大且放在顺手的位置" },
-      { "key": "B", "text": "用户短期记忆容量约为 7±2 个组块，菜单项不应超过 9 个" },
-      { "key": "C", "text": "选项越多用户决策时间越长，应减少选择数量" },
-      { "key": "D", "text": "用户会把接近的元素感知为一组" }
+      {
+        "key": "A",
+        "text": "目标越大、距离越近越容易点中，因此高频操作按钮应足够大且放在顺手的位置"
+      },
+      {
+        "key": "B",
+        "text": "用户短期记忆容量约为 7±2 个组块，菜单项不应超过 9 个"
+      },
+      {
+        "key": "C",
+        "text": "选项越多用户决策时间越长，应减少选择数量"
+      },
+      {
+        "key": "D",
+        "text": "用户会把接近的元素感知为一组"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "费茨定律指出指点目标所需时间与\"距离/尺寸\"相关：这解释了为什么主按钮要更大、移动端核心操作放在拇指热区、屏幕边角是高效位置。B 是米勒定律；C 是席克定律（Hick's Law）；D 是格式塔的接近性原则。",
-    "tags": ["费茨定律", "交互设计"],
+    "tags": [
+      "费茨定律",
+      "交互设计"
+    ],
     "difficulty": "medium",
-    "chapter": "mod-ui-ux-design-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-ui-ux-design-c-2",
+    "knowledge_points": [
+      "ux-kp-0007"
+    ],
     "estimated_time": 3
   },
   {
@@ -81,16 +157,34 @@
     "type": "single",
     "stem": "WCAG 无障碍标准建议，正文文字与背景的对比度至少应达到多少（AA 级）？",
     "options": [
-      { "key": "A", "text": "4.5:1" },
-      { "key": "B", "text": "1.5:1" },
-      { "key": "C", "text": "21:1 是最低要求" },
-      { "key": "D", "text": "2:1" }
+      {
+        "key": "A",
+        "text": "4.5:1"
+      },
+      {
+        "key": "B",
+        "text": "1.5:1"
+      },
+      {
+        "key": "C",
+        "text": "21:1 是最低要求"
+      },
+      {
+        "key": "D",
+        "text": "2:1"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "WCAG 2.x AA 级要求普通正文对比度至少 4.5:1，大号文字（约 18pt 或 14pt 加粗以上）可放宽到 3:1；AAA 级则要求 7:1。21:1 是纯黑与纯白的最大对比度，并非\"最低要求\"；1.5:1 和 2:1 都远低于可读标准。",
-    "tags": ["无障碍", "WCAG", "对比度"],
+    "tags": [
+      "无障碍",
+      "WCAG",
+      "对比度"
+    ],
     "difficulty": "medium",
-    "chapter": "mod-ui-ux-design-c-2",
+    "chapter": "mod-ui-ux-design-c-3",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -100,14 +194,31 @@
     "type": "single",
     "stem": "格式塔（Gestalt）原则中的\"接近性原则\"在界面设计里的典型应用是？",
     "options": [
-      { "key": "A", "text": "把相关的表单字段用更近的间距分组，组与组之间留更大空隙，用户无需边框就能感知归属关系" },
-      { "key": "B", "text": "把所有元素都设为相同颜色以保持一致" },
-      { "key": "C", "text": "把重要按钮放在离用户手指最近的地方" },
-      { "key": "D", "text": "让页面所有元素严格左对齐" }
+      {
+        "key": "A",
+        "text": "把相关的表单字段用更近的间距分组，组与组之间留更大空隙，用户无需边框就能感知归属关系"
+      },
+      {
+        "key": "B",
+        "text": "把所有元素都设为相同颜色以保持一致"
+      },
+      {
+        "key": "C",
+        "text": "把重要按钮放在离用户手指最近的地方"
+      },
+      {
+        "key": "D",
+        "text": "让页面所有元素严格左对齐"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "接近性原则指人会把空间上彼此靠近的元素感知为同一组，因此用间距（留白）本身就能建立信息层级与分组，比线框分割更轻盈。B 接近相似性原则的误用；C 是费茨定律的应用；D 涉及对齐原则，均非接近性的直接体现。",
-    "tags": ["格式塔", "视觉分组"],
+    "tags": [
+      "格式塔",
+      "视觉分组"
+    ],
     "difficulty": "medium",
     "chapter": "mod-ui-ux-design-c-3",
     "knowledge_points": [],
@@ -119,17 +230,37 @@
     "type": "single",
     "stem": "关于\"用户画像（Persona）\"的正确理解是？",
     "options": [
-      { "key": "A", "text": "基于真实用户研究数据抽象出的典型用户模型，用于让团队围绕具体的目标用户做设计决策" },
-      { "key": "B", "text": "对产品经理个人喜好的书面记录" },
-      { "key": "C", "text": "注册用户的头像与昵称展示规范" },
-      { "key": "D", "text": "凭空虚构的理想用户，数据越美好越有说服力" }
+      {
+        "key": "A",
+        "text": "基于真实用户研究数据抽象出的典型用户模型，用于让团队围绕具体的目标用户做设计决策"
+      },
+      {
+        "key": "B",
+        "text": "对产品经理个人喜好的书面记录"
+      },
+      {
+        "key": "C",
+        "text": "注册用户的头像与昵称展示规范"
+      },
+      {
+        "key": "D",
+        "text": "凭空虚构的理想用户，数据越美好越有说服力"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "Persona 应建立在访谈、问卷、行为数据等真实研究之上，浓缩出目标用户的目标、痛点、场景与行为特征，帮助团队对齐\"为谁设计\"。D 是常见反模式——没有数据支撑的画像会引导团队做出错误决策；B、C 与 Persona 概念无关。",
-    "tags": ["用户画像", "用户研究"],
+    "tags": [
+      "用户画像",
+      "用户研究"
+    ],
     "difficulty": "medium",
     "chapter": "mod-ui-ux-design-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ux-kp-0005",
+      "ux-kp-0004"
+    ],
     "estimated_time": 3
   },
   {
@@ -138,17 +269,37 @@
     "type": "single",
     "stem": "可用性测试（Usability Testing）中，主持人的规范做法是？",
     "options": [
-      { "key": "A", "text": "给出任务场景后观察用户自行操作，鼓励出声思考，不提示具体操作路径" },
-      { "key": "B", "text": "在用户卡住时立刻演示正确操作，避免浪费时间" },
-      { "key": "C", "text": "提问\"这个设计是不是很好用\"来收集满意度" },
-      { "key": "D", "text": "只邀请公司内部同事参与测试即可代表真实用户" }
+      {
+        "key": "A",
+        "text": "给出任务场景后观察用户自行操作，鼓励出声思考，不提示具体操作路径"
+      },
+      {
+        "key": "B",
+        "text": "在用户卡住时立刻演示正确操作，避免浪费时间"
+      },
+      {
+        "key": "C",
+        "text": "提问\"这个设计是不是很好用\"来收集满意度"
+      },
+      {
+        "key": "D",
+        "text": "只邀请公司内部同事参与测试即可代表真实用户"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "可用性测试的价值在于暴露真实使用中的障碍：主持人应保持中立、观察行为、鼓励 think-aloud。急于提示会掩盖问题（卡住本身就是重要发现）；\"是不是很好用\"是诱导性提问；内部同事带有知识诅咒，不能代表目标用户。",
-    "tags": ["可用性测试", "用户研究"],
+    "tags": [
+      "可用性测试",
+      "用户研究"
+    ],
     "difficulty": "medium",
-    "chapter": "mod-ui-ux-design-c-2",
-    "knowledge_points": [],
+    "chapter": "mod-ui-ux-design-c-1",
+    "knowledge_points": [
+      "ux-kp-0013",
+      "ux-kp-0004"
+    ],
     "estimated_time": 3
   },
   {
@@ -157,17 +308,37 @@
     "type": "single",
     "stem": "设计系统（Design System）中\"设计令牌（Design Token）\"指的是？",
     "options": [
-      { "key": "A", "text": "把颜色、字号、间距、圆角等基础样式抽象为可复用的命名变量，作为设计与代码的统一事实来源" },
-      { "key": "B", "text": "设计师登录设计工具的身份凭证" },
-      { "key": "C", "text": "标注切图时生成的图片文件" },
-      { "key": "D", "text": "组件库中最复杂的业务组件" }
+      {
+        "key": "A",
+        "text": "把颜色、字号、间距、圆角等基础样式抽象为可复用的命名变量，作为设计与代码的统一事实来源"
+      },
+      {
+        "key": "B",
+        "text": "设计师登录设计工具的身份凭证"
+      },
+      {
+        "key": "C",
+        "text": "标注切图时生成的图片文件"
+      },
+      {
+        "key": "D",
+        "text": "组件库中最复杂的业务组件"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "Design Token 把视觉决策参数化（如 color-primary、spacing-md、radius-sm），设计工具与前端代码共用同一套令牌，改一处即可全局生效，保证多端一致性并支撑主题切换。它与登录凭证、切图产物无关；组件是建立在令牌之上的更高层抽象。",
-    "tags": ["设计系统", "Design Token"],
+    "tags": [
+      "设计系统",
+      "Design Token"
+    ],
     "difficulty": "medium",
     "chapter": "mod-ui-ux-design-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ux-kp-0011",
+      "ux-kp-0012"
+    ],
     "estimated_time": 3
   },
   {
@@ -176,16 +347,33 @@
     "type": "single",
     "stem": "移动端设计中，为保证可点击性，iOS 人机界面指南建议的最小触控目标尺寸约为？",
     "options": [
-      { "key": "A", "text": "44 × 44 pt" },
-      { "key": "B", "text": "16 × 16 pt" },
-      { "key": "C", "text": "8 × 8 pt" },
-      { "key": "D", "text": "只要视觉上能看见就可以点击，无最小尺寸建议" }
+      {
+        "key": "A",
+        "text": "44 × 44 pt"
+      },
+      {
+        "key": "B",
+        "text": "16 × 16 pt"
+      },
+      {
+        "key": "C",
+        "text": "8 × 8 pt"
+      },
+      {
+        "key": "D",
+        "text": "只要视觉上能看见就可以点击，无最小尺寸建议"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "Apple HIG 建议触控目标不小于 44×44 pt（Android Material 对应约 48×48 dp），以适配手指点击精度，避免误触与点不中。过小的目标即使视觉可见也难以准确点击，尤其影响运动能力受限的用户，这也是无障碍设计的一部分。",
-    "tags": ["移动端设计", "触控目标"],
+    "tags": [
+      "移动端设计",
+      "触控目标"
+    ],
     "difficulty": "medium",
-    "chapter": "mod-ui-ux-design-c-1",
+    "chapter": "mod-ui-ux-design-c-2",
     "knowledge_points": [],
     "estimated_time": 2
   },
@@ -195,17 +383,36 @@
     "type": "single",
     "stem": "信息架构（IA）设计中，\"卡片分类法（Card Sorting）\"主要用于解决什么问题？",
     "options": [
-      { "key": "A", "text": "了解用户对内容的心智分类方式，指导导航结构与内容分组的设计" },
-      { "key": "B", "text": "决定界面卡片组件的圆角与阴影样式" },
-      { "key": "C", "text": "测算服务器渲染卡片列表的性能" },
-      { "key": "D", "text": "为用户随机分配会员卡等级" }
+      {
+        "key": "A",
+        "text": "了解用户对内容的心智分类方式，指导导航结构与内容分组的设计"
+      },
+      {
+        "key": "B",
+        "text": "决定界面卡片组件的圆角与阴影样式"
+      },
+      {
+        "key": "C",
+        "text": "测算服务器渲染卡片列表的性能"
+      },
+      {
+        "key": "D",
+        "text": "为用户随机分配会员卡等级"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "卡片分类让用户把写有内容条目的卡片按自己的理解分组命名（开放式）或归入既定类别（封闭式），从而揭示用户的心智模型，避免按公司组织架构而非用户认知来组织导航。它与视觉样式、性能、会员体系毫无关系。",
-    "tags": ["信息架构", "卡片分类"],
+    "tags": [
+      "信息架构",
+      "卡片分类"
+    ],
     "difficulty": "medium",
     "chapter": "mod-ui-ux-design-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ux-kp-0006"
+    ],
     "estimated_time": 3
   },
   {
@@ -214,17 +421,36 @@
     "type": "single",
     "stem": "关于视觉层级（Visual Hierarchy）的营造手段，下列说法正确的是？",
     "options": [
-      { "key": "A", "text": "通过大小、粗细、颜色对比、留白与位置等差异，引导用户先看到最重要的信息" },
-      { "key": "B", "text": "把所有文字设为同一字号以示公平" },
-      { "key": "C", "text": "层级只能靠加边框和分割线实现" },
-      { "key": "D", "text": "把所有元素都加粗标红即可突出全部重点" }
+      {
+        "key": "A",
+        "text": "通过大小、粗细、颜色对比、留白与位置等差异，引导用户先看到最重要的信息"
+      },
+      {
+        "key": "B",
+        "text": "把所有文字设为同一字号以示公平"
+      },
+      {
+        "key": "C",
+        "text": "层级只能靠加边框和分割线实现"
+      },
+      {
+        "key": "D",
+        "text": "把所有元素都加粗标红即可突出全部重点"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "视觉层级利用对比引导视线路径：标题大而重、正文适中、辅助信息弱化，配合留白与排布形成扫描顺序。B 抹平差异等于没有层级；C 忽视了更轻量的间距与字重手段；D 是典型错误——什么都强调等于什么都没强调。",
-    "tags": ["视觉层级", "排版"],
+    "tags": [
+      "视觉层级",
+      "排版"
+    ],
     "difficulty": "easy",
     "chapter": "mod-ui-ux-design-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ux-kp-0014"
+    ],
     "estimated_time": 2
   },
   {
@@ -233,14 +459,31 @@
     "type": "single",
     "stem": "A/B 测试在产品设计中的正确用法是？",
     "options": [
-      { "key": "A", "text": "将用户随机分为两组分别展示不同方案，用转化率等指标的统计显著差异判断哪个方案更优" },
-      { "key": "B", "text": "让设计团队内部投票选出更好看的方案" },
-      { "key": "C", "text": "同时改动十几个变量上线，看整体数据是否变好" },
-      { "key": "D", "text": "上线新版一周后与上线前一周的数据直接对比即可得出结论" }
+      {
+        "key": "A",
+        "text": "将用户随机分为两组分别展示不同方案，用转化率等指标的统计显著差异判断哪个方案更优"
+      },
+      {
+        "key": "B",
+        "text": "让设计团队内部投票选出更好看的方案"
+      },
+      {
+        "key": "C",
+        "text": "同时改动十几个变量上线，看整体数据是否变好"
+      },
+      {
+        "key": "D",
+        "text": "上线新版一周后与上线前一周的数据直接对比即可得出结论"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "A/B 测试的关键是同期随机分流与单一（或受控的）变量，并达到足够样本量与统计显著性。内部投票只是主观偏好；一次改动过多变量无法归因；前后对比会被节假日、营销活动等混杂因素污染，D 是常见误区。",
-    "tags": ["A/B测试", "数据驱动设计"],
+    "tags": [
+      "A/B测试",
+      "数据驱动设计"
+    ],
     "difficulty": "hard",
     "chapter": "mod-ui-ux-design-c-1",
     "knowledge_points": [],
@@ -252,16 +495,33 @@
     "type": "single",
     "stem": "响应式设计中\"移动优先（Mobile First）\"策略的含义是？",
     "options": [
-      { "key": "A", "text": "先为小屏设计核心内容与功能，再随屏幕增大渐进增强布局与能力" },
-      { "key": "B", "text": "只开发移动 App，放弃网页端" },
-      { "key": "C", "text": "把桌面版页面等比缩小塞进手机屏幕" },
-      { "key": "D", "text": "移动端页面必须先于桌面端三个月发布" }
+      {
+        "key": "A",
+        "text": "先为小屏设计核心内容与功能，再随屏幕增大渐进增强布局与能力"
+      },
+      {
+        "key": "B",
+        "text": "只开发移动 App，放弃网页端"
+      },
+      {
+        "key": "C",
+        "text": "把桌面版页面等比缩小塞进手机屏幕"
+      },
+      {
+        "key": "D",
+        "text": "移动端页面必须先于桌面端三个月发布"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "移动优先是设计与实现策略：受限的小屏迫使团队聚焦核心内容与操作，然后通过媒体查询等手段向平板、桌面渐进增强。它不等于放弃 Web；等比缩放会让触控目标过小、信息密度失衡，正是响应式要避免的做法；D 是对发布排期的曲解。",
-    "tags": ["响应式设计", "移动优先"],
+    "tags": [
+      "响应式设计",
+      "移动优先"
+    ],
     "difficulty": "medium",
-    "chapter": "mod-ui-ux-design-c-2",
+    "chapter": "mod-ui-ux-design-c-3",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -271,14 +531,33 @@
     "type": "multiple",
     "stem": "下列哪些属于格式塔（Gestalt）知觉组织原则？（多选）",
     "options": [
-      { "key": "A", "text": "接近性（Proximity）" },
-      { "key": "B", "text": "相似性（Similarity）" },
-      { "key": "C", "text": "闭合性（Closure）" },
-      { "key": "D", "text": "黄金分割（Golden Ratio）" }
+      {
+        "key": "A",
+        "text": "接近性（Proximity）"
+      },
+      {
+        "key": "B",
+        "text": "相似性（Similarity）"
+      },
+      {
+        "key": "C",
+        "text": "闭合性（Closure）"
+      },
+      {
+        "key": "D",
+        "text": "黄金分割（Golden Ratio）"
+      }
     ],
-    "answer": ["A", "B", "C"],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
     "explanation": "接近性（靠近的被视为一组）、相似性（外观相似的被视为同类）、闭合性（大脑自动补全不完整图形）都是格式塔心理学的知觉组织原则，此外还有连续性、共同命运等。黄金分割是比例美学概念，不属于格式塔原则。",
-    "tags": ["格式塔", "视觉原理"],
+    "tags": [
+      "格式塔",
+      "视觉原理"
+    ],
     "difficulty": "easy",
     "chapter": "mod-ui-ux-design-c-3",
     "knowledge_points": [],
@@ -290,17 +569,38 @@
     "type": "multiple",
     "stem": "设计一个表单页面时，下列哪些做法符合良好的 UX 实践？（多选）",
     "options": [
-      { "key": "A", "text": "标签清晰可见，不用 placeholder 完全替代字段标签" },
-      { "key": "B", "text": "行内即时校验，错误提示具体指出问题与修改方法" },
-      { "key": "C", "text": "只收集当前流程真正必要的字段，减轻填写负担" },
-      { "key": "D", "text": "提交失败后清空用户已填的全部内容，让用户重新填写" }
+      {
+        "key": "A",
+        "text": "标签清晰可见，不用 placeholder 完全替代字段标签"
+      },
+      {
+        "key": "B",
+        "text": "行内即时校验，错误提示具体指出问题与修改方法"
+      },
+      {
+        "key": "C",
+        "text": "只收集当前流程真正必要的字段，减轻填写负担"
+      },
+      {
+        "key": "D",
+        "text": "提交失败后清空用户已填的全部内容，让用户重新填写"
+      }
     ],
-    "answer": ["A", "B", "C"],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
     "explanation": "placeholder 在输入后消失，用户回查时失去上下文，故标签应常驻；即时且具体的错误反馈（如\"密码需至少 8 位\"）远优于笼统的\"输入有误\"；精简字段能显著提升完成率。D 是严重的反模式——丢弃用户输入会带来挫败感并直接导致流失。",
-    "tags": ["表单设计", "交互设计"],
+    "tags": [
+      "表单设计",
+      "交互设计"
+    ],
     "difficulty": "medium",
     "chapter": "mod-ui-ux-design-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ux-kp-0007"
+    ],
     "estimated_time": 4
   },
   {
@@ -309,14 +609,33 @@
     "type": "multiple",
     "stem": "下列哪些属于\"暗黑模式（Dark Mode）\"设计时应注意的要点？（多选）",
     "options": [
-      { "key": "A", "text": "避免使用纯黑背景配纯白文字，适当降低对比以减少眩光和视觉疲劳" },
-      { "key": "B", "text": "饱和度过高的品牌色在深色背景上会产生振动感，需要调整明度与饱和度" },
-      { "key": "C", "text": "用不同深浅的表面色（elevation）代替阴影来表达层级" },
-      { "key": "D", "text": "直接把浅色界面所有颜色数值取反即可得到合格的深色主题" }
+      {
+        "key": "A",
+        "text": "避免使用纯黑背景配纯白文字，适当降低对比以减少眩光和视觉疲劳"
+      },
+      {
+        "key": "B",
+        "text": "饱和度过高的品牌色在深色背景上会产生振动感，需要调整明度与饱和度"
+      },
+      {
+        "key": "C",
+        "text": "用不同深浅的表面色（elevation）代替阴影来表达层级"
+      },
+      {
+        "key": "D",
+        "text": "直接把浅色界面所有颜色数值取反即可得到合格的深色主题"
+      }
     ],
-    "answer": ["A", "B", "C"],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
     "explanation": "Material Design 深色主题指南建议：背景用深灰（如 #121212）而非纯黑，正文用非纯白并控制对比；高饱和色需去饱和处理；深色下阴影不明显，用表面明度差表达海拔层级。D 的颜色取反会破坏语义与层级关系，产出不可用的界面。",
-    "tags": ["暗黑模式", "色彩设计"],
+    "tags": [
+      "暗黑模式",
+      "色彩设计"
+    ],
     "difficulty": "hard",
     "chapter": "mod-ui-ux-design-c-2",
     "knowledge_points": [],
@@ -328,14 +647,33 @@
     "type": "multiple",
     "stem": "关于栅格系统（Grid System），下列说法正确的有？（多选）",
     "options": [
-      { "key": "A", "text": "栅格由列（column）、水槽（gutter）和边距（margin）构成" },
-      { "key": "B", "text": "Web 端常用 12 列栅格，因为 12 可以被 2、3、4、6 整除，组合灵活" },
-      { "key": "C", "text": "栅格帮助建立对齐与节奏，让多人协作的页面保持一致性" },
-      { "key": "D", "text": "使用栅格后任何元素都绝对不允许打破栅格" }
+      {
+        "key": "A",
+        "text": "栅格由列（column）、水槽（gutter）和边距（margin）构成"
+      },
+      {
+        "key": "B",
+        "text": "Web 端常用 12 列栅格，因为 12 可以被 2、3、4、6 整除，组合灵活"
+      },
+      {
+        "key": "C",
+        "text": "栅格帮助建立对齐与节奏，让多人协作的页面保持一致性"
+      },
+      {
+        "key": "D",
+        "text": "使用栅格后任何元素都绝对不允许打破栅格"
+      }
     ],
-    "answer": ["A", "B", "C"],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
     "explanation": "A、B、C 是栅格系统的基本构成与价值：列承载内容、水槽分隔、边距限定版心，12 列的高可除性带来灵活分栏，统一栅格保障团队产出一致。D 过于绝对：刻意的破格（breaking the grid）是成熟的设计手法，用于制造视觉焦点，关键是有意识而非随意。",
-    "tags": ["栅格系统", "布局"],
+    "tags": [
+      "栅格系统",
+      "布局"
+    ],
     "difficulty": "medium",
     "chapter": "mod-ui-ux-design-c-3",
     "knowledge_points": [],
@@ -347,9 +685,14 @@
     "type": "judge",
     "stem": "在界面中仅用红绿颜色区分\"错误\"与\"成功\"状态，对色觉障碍用户是不友好的，应辅以图标或文字等非颜色线索。",
     "options": [],
-    "answer": ["T"],
+    "answer": [
+      "T"
+    ],
     "explanation": "正确。红绿色盲是最常见的色觉障碍类型，仅靠颜色传达状态会让这部分用户无法区分。WCAG 明确要求颜色不能作为传达信息的唯一手段，应叠加图标形状（✓/✗）、文字说明或纹理等冗余线索。",
-    "tags": ["无障碍", "色彩设计"],
+    "tags": [
+      "无障碍",
+      "色彩设计"
+    ],
     "difficulty": "easy",
     "chapter": "mod-ui-ux-design-c-1",
     "knowledge_points": [],
@@ -361,12 +704,20 @@
     "type": "judge",
     "stem": "可用性测试通常需要上百名用户参与才能发现界面中的主要可用性问题。",
     "options": [],
-    "answer": ["F"],
+    "answer": [
+      "F"
+    ],
     "explanation": "错误。尼尔森的经典研究表明约 5 名代表性用户即可发现大约 85% 的主要可用性问题，更有效的做法是小样本、多轮次的\"测试—修改—再测试\"迭代。上百人的大样本更适合定量研究（如 A/B 测试、问卷），而非定性可用性测试。",
-    "tags": ["可用性测试", "用户研究"],
+    "tags": [
+      "可用性测试",
+      "用户研究"
+    ],
     "difficulty": "medium",
     "chapter": "mod-ui-ux-design-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ux-kp-0013",
+      "ux-kp-0004"
+    ],
     "estimated_time": 2
   },
   {
@@ -375,9 +726,14 @@
     "type": "judge",
     "stem": "留白（负空间）是被浪费的屏幕面积，优秀的设计应该用内容尽量填满每一寸空间。",
     "options": [],
-    "answer": ["F"],
+    "answer": [
+      "F"
+    ],
     "explanation": "错误。留白是主动的设计元素：它划分信息分组、建立视觉层级、提升可读性并营造品质感。塞满内容会抬高认知负荷、模糊重点。信息密度应服务于场景（仪表盘可以更密，营销页更疏），但\"填满即好\"是明确的误区。",
-    "tags": ["留白", "版式设计"],
+    "tags": [
+      "留白",
+      "版式设计"
+    ],
     "difficulty": "easy",
     "chapter": "mod-ui-ux-design-c-3",
     "knowledge_points": [],
@@ -389,12 +745,19 @@
     "type": "judge",
     "stem": "\"用户旅程图（User Journey Map）\"用于梳理用户达成目标的全过程，包括各阶段的行为、触点、情绪与痛点。",
     "options": [],
-    "answer": ["T"],
+    "answer": [
+      "T"
+    ],
     "explanation": "正确。旅程图以时间轴展开用户从产生需求到完成目标的各阶段，标注行为、接触点、想法与情绪曲线，从而定位体验低谷与改进机会点。它帮助跨职能团队建立对用户全局体验的共同认知，是服务设计与体验优化的核心工具。",
-    "tags": ["用户旅程图", "用户研究"],
+    "tags": [
+      "用户旅程图",
+      "用户研究"
+    ],
     "difficulty": "easy",
     "chapter": "mod-ui-ux-design-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ux-kp-0004"
+    ],
     "estimated_time": 2
   },
   {
@@ -403,9 +766,14 @@
     "type": "short",
     "stem": "衡量任务完成难易的常用可用性量表 SUS 的中文全称或英文全称是什么？（写出\"系统可用性量表\"或其英文全称）",
     "options": [],
-    "answer": ["系统可用性量表|System Usability Scale|SUS量表"],
+    "answer": [
+      "系统可用性量表|System Usability Scale|SUS量表"
+    ],
     "explanation": "SUS（System Usability Scale，系统可用性量表）由 10 道李克特五级量表题构成，奇数题正向、偶数题反向计分，换算为 0-100 分，68 分约为行业平均水平。它成本低、信度高，是可用性评估中使用最广的标准化问卷之一。",
-    "tags": ["SUS", "可用性评估"],
+    "tags": [
+      "SUS",
+      "可用性评估"
+    ],
     "difficulty": "hard",
     "chapter": "mod-ui-ux-design-c-2",
     "knowledge_points": [],
@@ -417,12 +785,19 @@
     "type": "short",
     "stem": "斯坦福设计思维（Design Thinking）五阶段模型中，排在第一位的阶段叫什么？（中文或英文均可）",
     "options": [],
-    "answer": ["共情|同理心|移情|Empathize|empathize"],
+    "answer": [
+      "共情|同理心|移情|Empathize|empathize"
+    ],
     "explanation": "设计思维五阶段为：共情（Empathize）→ 定义（Define）→ 构思（Ideate）→ 原型（Prototype）→ 测试（Test）。共情阶段通过访谈、观察、沉浸等方式深入理解用户的真实需求与处境，是后续所有设计决策的根基；五阶段并非严格线性，可反复迭代。",
-    "tags": ["设计思维", "流程方法"],
+    "tags": [
+      "设计思维",
+      "流程方法"
+    ],
     "difficulty": "easy",
     "chapter": "mod-ui-ux-design-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ux-kp-0003"
+    ],
     "estimated_time": 2
   }
 ]

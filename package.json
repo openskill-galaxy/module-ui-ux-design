@@ -2,7 +2,7 @@
   "name": "openskill-module-ui-ux-design",
   "version": "1.0.0",
   "private": true,
-  "description": "OpenSkill Galaxy reusable static learning module template.",
+  "description": "面向产品经理前端开发者和设计入门者",
   "type": "module",
   "scripts": {
     "dev": "vite",

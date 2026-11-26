@@ -1,71 +1,72 @@
 [
   {
     "id": "mod-ui-ux-design-c-1",
-    "title": "UI/UX设计与产品原型 架构原理与初始化",
+    "title": "区分界面问题与体验问题 / 用户访谈与可用性测试",
     "slug": "course-1",
-    "summary": "深度探索 UI/UX设计与产品原型 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖UI、UX、基础概念、可用性原则、尼尔森启发式、用户画像、用户研究、可用性测试。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 50,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-ui-ux-design-l-1",
       "mod-ui-ux-design-l-2"
     ],
     "tags": [
-      "UI设计",
-      "UX设计",
-      "产品原型",
-      "Figma",
-      "交互设计",
-      "设计系统",
+      "UI",
+      "UX",
+      "基础概念",
+      "可用性原则",
+      "尼尔森启发式",
+      "用户画像",
       "用户研究",
-      "作品集"
+      "可用性测试"
     ]
   },
   {
     "id": "mod-ui-ux-design-c-2",
-    "title": "UI/UX设计与产品原型 核心机制与开发实战",
+    "title": "线框图与信息架构 / 触控目标与交互效率",
     "slug": "course-2",
-    "summary": "掌握 UI/UX设计与产品原型 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖原型设计、线框图、信息架构、卡片分类、费茨定律、交互设计、移动端设计、触控目标。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 50,
+    "estimatedHours": 0.3,
     "lessons": [
       "mod-ui-ux-design-l-3",
       "mod-ui-ux-design-l-4"
     ],
     "tags": [
-      "UI设计",
-      "UX设计",
-      "产品原型",
-      "Figma",
+      "原型设计",
+      "线框图",
+      "信息架构",
+      "卡片分类",
+      "费茨定律",
       "交互设计",
-      "设计系统",
-      "用户研究",
-      "作品集"
+      "移动端设计",
+      "触控目标"
     ]
   },
   {
     "id": "mod-ui-ux-design-c-3",
-    "title": "UI/UX设计与产品原型 高级优化与生产部署",
+    "title": "视觉层级与颜色对比 / 设计令牌与响应式布局",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖视觉层级、排版、无障碍、WCAG、对比度、设计系统、Design Token、响应式设计。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 50,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-ui-ux-design-l-5",
       "mod-ui-ux-design-l-6"
     ],
     "tags": [
-      "UI设计",
-      "UX设计",
-      "产品原型",
-      "Figma",
-      "交互设计",
+      "视觉层级",
+      "排版",
+      "无障碍",
+      "WCAG",
+      "对比度",
       "设计系统",
-      "用户研究",
-      "作品集"
+      "Design Token",
+      "响应式设计",
+      "移动优先"
     ]
   }
 ]

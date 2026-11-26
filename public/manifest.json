@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "UI/UX设计与产品原型",
+  "name": "OpenSkill Galaxy — UI/UX设计与产品原型",
+  "description": "面向产品经理前端开发者和设计入门者的用户体验用户研究信息架构交互设计线框图高保真UIFigma设计系统可用性测试与作品集训练。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-ui-ux-design/",
+  "scope": "/module-ui-ux-design/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }
